@@ -1,15 +1,4 @@
 {
- "2026-10-04": {
-  "agent": 26,
-  "alignment": 8,
-  "diffusion model": 4,
-  "foundation model": 2,
-  "large language model": 14,
-  "monte carlo": 1,
-  "privacy-preserving": 3,
-  "reasoning": 23,
-  "reinforcement learning": 7
- },
  "2026-10-05": {
   "agent": 8,
   "alignment": 6,
@@ -733,5 +722,15 @@
   "premium": 2,
   "stock return": 3,
   "volatility": 4
+ },
+ "2026-12-04": {
+  "credit scoring": 1,
+  "fraud": 1,
+  "fraud detection": 1,
+  "insurance": 1,
+  "portfolio optimization": 2,
+  "premium": 2,
+  "suspicious transaction": 1,
+  "volatility": 1
  }
 }
