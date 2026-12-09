@@ -1,22 +1,4 @@
 {
- "2026-10-09": {
-  "agent": 35,
-  "alignment": 11,
-  "data protection": 8,
-  "differential privacy": 1,
-  "diffusion model": 2,
-  "federated learning": 1,
-  "foundation model": 5,
-  "gdpr": 7,
-  "large language model": 20,
-  "membership inference": 1,
-  "monte carlo": 1,
-  "portfolio optimization": 1,
-  "privacy-preserving": 3,
-  "reasoning": 23,
-  "reinforcement learning": 8,
-  "synthetic data": 2
- },
  "2026-10-10": {
   "agent": 34,
   "alignment": 10,
@@ -674,5 +656,18 @@
  },
  "2026-12-06": {},
  "2026-12-07": {},
- "2026-12-08": {}
+ "2026-12-08": {},
+ "2026-12-09": {
+  "claim frequency": 1,
+  "claim severity": 1,
+  "claims": 1,
+  "fraud": 1,
+  "fraud detection": 1,
+  "graph neural network": 1,
+  "lending": 1,
+  "option pricing": 1,
+  "portfolio optimization": 1,
+  "premium": 1,
+  "volatility": 1
+ }
 }
