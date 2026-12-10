@@ -1,20 +1,4 @@
 {
- "2026-10-10": {
-  "agent": 34,
-  "alignment": 10,
-  "data protection": 5,
-  "differential privacy": 1,
-  "diffusion model": 1,
-  "federated learning": 1,
-  "foundation model": 4,
-  "gdpr": 4,
-  "large language model": 14,
-  "membership inference": 1,
-  "privacy-preserving": 3,
-  "reasoning": 18,
-  "reinforcement learning": 7,
-  "synthetic data": 1
- },
  "2026-10-11": {
   "agent": 30,
   "alignment": 7,
@@ -669,5 +653,10 @@
   "portfolio optimization": 1,
   "premium": 1,
   "volatility": 1
+ },
+ "2026-12-10": {
+  "claims": 1,
+  "insurance": 1,
+  "premium": 1
  }
 }
