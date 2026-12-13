@@ -1,13 +1,4 @@
 {
- "2026-10-13": {
-  "agent": 11,
-  "alignment": 3,
-  "foundation model": 3,
-  "large language model": 7,
-  "monte carlo": 2,
-  "reasoning": 15,
-  "reinforcement learning": 2
- },
  "2026-10-14": {
   "agent": 47,
   "alignment": 12,
@@ -643,5 +634,6 @@
   "insurance": 1,
   "stock price": 1,
   "volatility": 1
- }
+ },
+ "2026-12-13": {}
 }
