@@ -1,39 +1,4 @@
 {
- "2026-10-15": {
-  "agent": 44,
-  "alignment": 7,
-  "data protection": 1,
-  "derivatives": 1,
-  "diffusion model": 4,
-  "federated learning": 6,
-  "foundation model": 6,
-  "large language model": 19,
-  "membership inference": 1,
-  "monte carlo": 1,
-  "physics-informed": 2,
-  "privacy-preserving": 3,
-  "reasoning": 19,
-  "reinforcement learning": 16,
-  "risk model": 1,
-  "synthetic data": 3,
-  "volatility": 1
- },
- "2026-10-16": {
-  "agent": 49,
-  "alignment": 8,
-  "data protection": 1,
-  "differential privacy": 3,
-  "federated learning": 5,
-  "foundation model": 4,
-  "gdpr": 1,
-  "large language model": 15,
-  "monte carlo": 1,
-  "physics-informed": 1,
-  "privacy-preserving": 7,
-  "reasoning": 21,
-  "reinforcement learning": 23,
-  "synthetic data": 3
- },
  "2026-10-17": {
   "agent": 39,
   "alignment": 5,
@@ -616,5 +581,15 @@
   "volatility": 1
  },
  "2026-12-13": {},
- "2026-12-14": {}
+ "2026-12-14": {},
+ "2026-12-16": {
+  "equity": 1,
+  "explainab": 2,
+  "fraud": 1,
+  "fraud detection": 1,
+  "implied volatility": 2,
+  "insurance": 2,
+  "premium": 1,
+  "volatility": 2
+ }
 }
