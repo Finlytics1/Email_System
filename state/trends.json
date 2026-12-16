@@ -583,13 +583,12 @@
  "2026-12-13": {},
  "2026-12-14": {},
  "2026-12-16": {
-  "equity": 1,
-  "explainab": 2,
+  "factor model": 1,
   "fraud": 1,
-  "fraud detection": 1,
-  "implied volatility": 2,
-  "insurance": 2,
+  "insurance": 1,
+  "option pricing": 1,
   "premium": 1,
-  "volatility": 2
+  "stock return": 1,
+  "volatility": 1
  }
 }
