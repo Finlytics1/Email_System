@@ -1,17 +1,4 @@
 {
- "2026-10-17": {
-  "agent": 39,
-  "alignment": 5,
-  "differential privacy": 1,
-  "federated learning": 3,
-  "foundation model": 2,
-  "large language model": 9,
-  "monte carlo": 1,
-  "privacy-preserving": 3,
-  "reasoning": 15,
-  "reinforcement learning": 15,
-  "synthetic data": 3
- },
  "2026-10-18": {
   "agent": 32,
   "alignment": 5,
@@ -590,5 +577,17 @@
   "premium": 1,
   "stock return": 1,
   "volatility": 1
+ },
+ "2026-12-17": {
+  "borrower": 1,
+  "claims": 2,
+  "equity": 2,
+  "factor model": 1,
+  "financial fraud": 1,
+  "fraud": 1,
+  "fraud detection": 1,
+  "implied volatility": 1,
+  "stock price": 1,
+  "volatility": 2
  }
 }
