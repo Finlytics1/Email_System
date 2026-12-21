@@ -1,23 +1,4 @@
 {
- "2026-10-21": {
-  "agent": 37,
-  "alignment": 7,
-  "differential privacy": 5,
-  "diffusion model": 6,
-  "federated learning": 5,
-  "foundation model": 5,
-  "large language model": 12,
-  "membership inference": 1,
-  "model inversion": 1,
-  "physics-informed": 1,
-  "portfolio optimization": 1,
-  "privacy attack": 2,
-  "privacy-preserving": 5,
-  "reasoning": 18,
-  "reinforcement learning": 4,
-  "synthetic data": 2,
-  "volatility": 1
- },
  "2026-10-22": {
   "agent": 52,
   "alignment": 3,
@@ -560,5 +541,13 @@
   "claims": 1,
   "volatility": 1
  },
- "2026-12-20": {}
+ "2026-12-20": {},
+ "2026-12-21": {
+  "actuarial": 1,
+  "glm": 1,
+  "insurance": 1,
+  "limit order book": 1,
+  "market microstructure": 1,
+  "volatility": 1
+ }
 }
