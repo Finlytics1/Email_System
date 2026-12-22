@@ -1,19 +1,4 @@
 {
- "2026-10-22": {
-  "agent": 52,
-  "alignment": 3,
-  "data protection": 1,
-  "differential privacy": 2,
-  "diffusion model": 2,
-  "federated learning": 5,
-  "foundation model": 2,
-  "large language model": 13,
-  "privacy-preserving": 3,
-  "reasoning": 22,
-  "reinforcement learning": 13,
-  "synthetic data": 2,
-  "volatility": 1
- },
  "2026-10-23": {
   "agent": 39,
   "alignment": 5,
@@ -548,6 +533,17 @@
   "insurance": 1,
   "limit order book": 1,
   "market microstructure": 1,
+  "volatility": 1
+ },
+ "2026-12-22": {
+  "actuarial": 1,
+  "discrimination-free": 1,
+  "equity": 1,
+  "fair pricing": 1,
+  "implied volatility": 1,
+  "insurance": 2,
+  "lending": 1,
+  "premium": 1,
   "volatility": 1
  }
 }
