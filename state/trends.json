@@ -1,18 +1,4 @@
 {
- "2026-10-24": {
-  "agent": 30,
-  "alignment": 5,
-  "differential privacy": 1,
-  "diffusion model": 3,
-  "federated learning": 1,
-  "foundation model": 4,
-  "large language model": 11,
-  "physics-informed": 1,
-  "privacy-preserving": 1,
-  "reasoning": 13,
-  "reinforcement learning": 4,
-  "synthetic data": 1
- },
  "2026-10-25": {
   "agent": 24,
   "alignment": 3,
@@ -534,5 +520,14 @@
   "lending": 1,
   "premium": 1,
   "volatility": 3
+ },
+ "2026-12-24": {
+  "claims": 1,
+  "credit risk": 1,
+  "default prediction": 1,
+  "lending": 1,
+  "probability of default": 1,
+  "stock price": 1,
+  "volatility": 2
  }
 }
