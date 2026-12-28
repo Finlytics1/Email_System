@@ -1,10 +1,6 @@
 {
  "https://arxiv.org/abs/2610.36083": "2026-10-29",
  "https://arxiv.org/abs/2610.36458": "2026-10-29",
- "https://arxiv.org/abs/2610.36768": "2026-10-28",
- "https://arxiv.org/abs/2610.36921": "2026-10-28",
- "https://arxiv.org/abs/2610.37365": "2026-10-28",
- "https://arxiv.org/abs/2610.37473": "2026-10-28",
  "https://arxiv.org/abs/2610.38970": "2026-10-31",
  "https://arxiv.org/abs/2610.39008": "2026-10-30",
  "https://arxiv.org/abs/2610.39132": "2026-10-31",
@@ -140,16 +136,13 @@
  "https://huggingface.co/papers/2608.22237": "2026-11-15",
  "https://huggingface.co/papers/2610.20832": "2026-11-01",
  "https://huggingface.co/papers/2610.22684": "2026-10-29",
- "https://huggingface.co/papers/2610.24520": "2026-10-28",
  "https://huggingface.co/papers/2610.30132": "2026-10-30",
  "https://huggingface.co/papers/2610.30435": "2026-10-29",
  "https://huggingface.co/papers/2610.31670": "2026-10-30",
  "https://huggingface.co/papers/2610.33066": "2026-10-29",
  "https://huggingface.co/papers/2610.33106": "2026-10-31",
- "https://huggingface.co/papers/2610.34491": "2026-10-28",
  "https://huggingface.co/papers/2610.35201": "2026-10-29",
  "https://huggingface.co/papers/2610.37161": "2026-11-01",
- "https://huggingface.co/papers/2610.37666": "2026-10-28",
  "https://huggingface.co/papers/2610.39264": "2026-10-30",
  "https://huggingface.co/papers/2610.39301": "2026-10-31",
  "https://huggingface.co/papers/2610.39671": "2026-11-12",
@@ -217,6 +210,5 @@
  "https://www.bis.org/publications/bulletin-145-exchange-rates-changing-global-landscape": "2026-12-19",
  "https://www.bis.org/publications/fsi-insight-guidelines-counterparty-credit-risk-management-executive-summary": "2026-11-26",
  "https://www.bis.org/publications/working-paper-1400-banking-across-borders-where-lend-differs-sector": "2026-11-27",
- "https://www.bis.org/publications/working-paper-1404-term-structure-dollar-funding": "2026-12-05",
- "https://www.eff.org/deeplinks/2026/10/social-media-when-elections-are-close-doing-impossible-better": "2026-10-28"
+ "https://www.bis.org/publications/working-paper-1404-term-structure-dollar-funding": "2026-12-05"
 }
