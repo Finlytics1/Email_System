@@ -1,22 +1,4 @@
 {
- "2026-10-30": {
-  "agent": 34,
-  "alignment": 7,
-  "data leakage": 1,
-  "differential privacy": 1,
-  "diffusion model": 3,
-  "federated learning": 7,
-  "foundation model": 7,
-  "large language model": 11,
-  "membership inference": 1,
-  "model inversion": 1,
-  "physics-informed": 1,
-  "privacy-preserving": 2,
-  "reasoning": 7,
-  "reinforcement learning": 8,
-  "synthetic data": 2,
-  "volatility": 1
- },
  "2026-10-31": {
   "agent": 31,
   "alignment": 4,
@@ -462,5 +444,13 @@
  "2026-12-26": {},
  "2026-12-27": {},
  "2026-12-28": {},
- "2026-12-29": {}
+ "2026-12-29": {},
+ "2026-12-30": {
+  "claims": 2,
+  "credit scoring": 1,
+  "explainab": 1,
+  "fraud": 1,
+  "fraud detection": 1,
+  "glm": 1
+ }
 }
