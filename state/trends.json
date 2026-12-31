@@ -1,16 +1,4 @@
 {
- "2026-10-31": {
-  "agent": 31,
-  "alignment": 4,
-  "diffusion model": 2,
-  "federated learning": 3,
-  "foundation model": 5,
-  "large language model": 8,
-  "model inversion": 1,
-  "privacy-preserving": 2,
-  "reasoning": 7,
-  "reinforcement learning": 7
- },
  "2026-11-01": {
   "agent": 26,
   "alignment": 2,
@@ -452,5 +440,14 @@
   "fraud": 1,
   "fraud detection": 1,
   "glm": 1
+ },
+ "2026-12-31": {
+  "claims": 1,
+  "credit scoring": 1,
+  "explainab": 1,
+  "insurance": 1,
+  "premium": 1,
+  "stock return": 1,
+  "volatility": 1
  }
 }
