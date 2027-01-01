@@ -1,13 +1,4 @@
 {
- "2026-11-01": {
-  "agent": 26,
-  "alignment": 2,
-  "diffusion model": 2,
-  "foundation model": 4,
-  "large language model": 7,
-  "reasoning": 6,
-  "reinforcement learning": 7
- },
  "2026-11-02": {
   "agent": 27,
   "alignment": 5,
@@ -448,6 +439,16 @@
   "insurance": 1,
   "premium": 1,
   "stock return": 1,
+  "volatility": 1
+ },
+ "2027-01-01": {
+  "asset pricing": 1,
+  "claims": 1,
+  "factor model": 1,
+  "implied volatility": 1,
+  "insurance": 1,
+  "premium": 1,
+  "risk premium": 1,
   "volatility": 1
  }
 }
