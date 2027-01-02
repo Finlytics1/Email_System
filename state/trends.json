@@ -1,14 +1,4 @@
 {
- "2026-11-02": {
-  "agent": 27,
-  "alignment": 5,
-  "diffusion model": 1,
-  "foundation model": 7,
-  "large language model": 10,
-  "reasoning": 16,
-  "reinforcement learning": 14,
-  "synthetic data": 1
- },
  "2026-11-03": {
   "agent": 44,
   "alignment": 7,
@@ -450,5 +440,6 @@
   "premium": 1,
   "risk premium": 1,
   "volatility": 1
- }
+ },
+ "2027-01-02": {}
 }
